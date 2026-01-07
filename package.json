@@ -1,0 +1,19 @@
+{
+  "name": "funtoken-widget-api",
+  "version": "1.0.0",
+  "description": "Backend API for FunToken Payment Widget - Orders, Verification, and Price endpoints with Vercel KV database",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "@vercel/kv": "^2.0.0"
+  },
+  "devDependencies": {
+    "vercel": "^32.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
